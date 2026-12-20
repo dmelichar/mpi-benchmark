@@ -1,9 +1,16 @@
 # MPI Benchmark
 
-> An implementation of MPI collectives and a benchmark suite to test their latency performance
+> A work-in-progress benchmark suite for measuring MPI collective latencies
+
+> [!WARNING]
+> **Work in progress.** This repository is actively being developed and
+> refactored. Benchmarks, CLI options, output formats, and test
+> configurations may change without notice, and some functionality is
+> incomplete. Results should be treated as experimental.
 
 ## Table of contents
 
+- [Project status](#project-status)
 - [Overview](#overview)
 - [Installation](#installation)
 - [Usage](#usage)
@@ -12,7 +19,7 @@
 
 ## Overview
 
-This repository contains source code that allows for testing different implementations of the MPI standard. The repository consists of a few programs that each do one thing well and can be used together. The repository is structured as follows
+This repository contains source code for benchmarking the latency of a subset of MPI collective operations. The repository consists of a few programs that each do one thing well and can be used together. The repository is structured as follows
 
     ├── CMakeLists.txt
     ├── README.md
@@ -44,6 +51,21 @@ The test files in `test/` consist of `data.py` which allows for generating  some
 The `test/custom.csv` file is an example of how a message distribution for either `scatterv`, `gatherv`, or `allgatherv` with four processes looks like. It reads as the root process sending 10 messages to each other process including itself. The message distribution will be explained in the [message distribution](#message-distribution) section.
 
 The `test/example.json` file is an example of how a suite of test cases looks like. It consists of three test cases each with a different message distribution that will be generated when the test suite is run. It also specifies the number of processes to run, the timeout after which the test suite will stop, and where the latency results shall be saved to. We also provide a test cases for each of the common message distributions defined in `data.py`. The test suite will be explained in more detail in the [test suite](#test-suite) section.
+
+## Project status
+
+This repository is a work in progress and is primarily a learning and
+experimentation project. Current limitations include:
+
+- `alltoallw` is incomplete.
+- The benchmark harness is being refactored and optimized; timing output
+  and CLI behavior may change.
+- Results have not yet been validated across all MPI implementations,
+  process counts, and data types.
+- Use the results as experimental measurements, not as authoritative
+  benchmarks.
+
+See [`TODO.md`](TODO.md) for the planned optimization and refactoring roadmap.
 
 ## Installation
 
