@@ -1,0 +1,10 @@
+                         Avg Latency (μs)        Min Latency (μs)        Max Latency (μs)        
+Rank 0                   728.579                  576.266                  1620                     
+Rank 1                   728.425                  259.443                  1607.45                  
+Rank 2                   728.534                  462.42                   1725.66                  
+Rank 3                   728.663                  576.617                  1618.43                  
+
+Global messages count    Avg Latency (μs)        Min Latency (μs)        Max Latency (μs)        Iterations               
+1048576                  728.55                   259.443                  1725.66                  1566                     
+
+Latencies saved to baseline/csv/scatterv.csv

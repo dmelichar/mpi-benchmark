@@ -11,7 +11,8 @@
                     "nproc": 4,
                     "val": 10
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "scatterv-normal",
@@ -22,7 +23,8 @@
                 "params": {
                     "nproc": 4
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "scatterv-exponential",
@@ -33,7 +35,8 @@
                 "params": {
                     "nproc": 4
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "scatterv-increasing",
@@ -45,7 +48,8 @@
                     "nproc": 4,
                     "avg": 3
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "scatterv-decreasing",
@@ -57,7 +61,8 @@
                     "nproc": 4,
                     "avg": 3
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "scatterv-zipfian",
@@ -68,7 +73,8 @@
                 "params": {
                     "nproc": 4
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "scatterv-uniform",
@@ -80,7 +86,8 @@
                     "nproc": 4,
                     "avg": 3
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "scatterv-bucket",
@@ -92,7 +99,8 @@
                     "nproc": 4,
                     "avg": 10
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "scatterv-spikes",
@@ -104,7 +112,8 @@
                     "nproc": 4,
                     "avg": 3
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "scatterv-alternating",
@@ -116,7 +125,8 @@
                     "nproc": 4,
                     "avg": 3
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "scatterv-two-blocks",
@@ -128,7 +138,8 @@
                     "nproc": 4,
                     "avg": 3
                 }
-            }
+            },
+            "timeout": 0.01
         }
     ],
     "global_config": {
@@ -136,7 +147,7 @@
         "nproc": 4,
         "output": {
             "directory": "./results",
-            "verbose": "true"
+            "verbose": true
         }
     }
 }

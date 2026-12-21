@@ -11,7 +11,8 @@
                     "nproc": 4,
                     "val": 100
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "allgatherv-equal-8p-100",
@@ -23,7 +24,8 @@
                     "nproc": 8,
                     "val": 100
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "allgatherv-equal-16p-100",
@@ -35,7 +37,8 @@
                     "nproc": 16,
                     "val": 100
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "allgatherv-equal-32p-100",
@@ -47,7 +50,8 @@
                     "nproc": 32,
                     "val": 100
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "allgatherv-increasing-4p-100",
@@ -59,7 +63,8 @@
                     "nproc": 4,
                     "avg": 100
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "allgatherv-increasing-8p-100",
@@ -71,7 +76,8 @@
                     "nproc": 8,
                     "avg": 100
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "allgatherv-increasing-16p-100",
@@ -83,7 +89,8 @@
                     "nproc": 16,
                     "avg": 100
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "allgatherv-increasing-32p-100",
@@ -95,7 +102,8 @@
                     "nproc": 32,
                     "avg": 100
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "allgatherv-two_blocks-4p-100",
@@ -107,7 +115,8 @@
                     "nproc": 4,
                     "avg": 100
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "allgatherv-two_blocks-8p-100",
@@ -119,7 +128,8 @@
                     "nproc": 8,
                     "avg": 100
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "allgatherv-two_blocks-16p-100",
@@ -131,7 +141,8 @@
                     "nproc": 16,
                     "avg": 100
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "allgatherv-two_blocks-32p-100",
@@ -143,7 +154,8 @@
                     "nproc": 32,
                     "avg": 100
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "allgatherv-spikes-4p-100",
@@ -156,7 +168,8 @@
                     "avg": 100,
                     "rho": 3
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "allgatherv-spikes-8p-100",
@@ -169,7 +182,8 @@
                     "avg": 100,
                     "rho": 3
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "allgatherv-spikes-16p-100",
@@ -182,7 +196,8 @@
                     "avg": 100,
                     "rho": 3
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "allgatherv-spikes-32p-100",
@@ -195,7 +210,8 @@
                     "avg": 100,
                     "rho": 3
                 }
-            }
+            },
+            "timeout": 0.01
         }
     ],
     "global_config": {
@@ -203,7 +219,7 @@
         "nproc": 4,
         "output": {
             "directory": "./results",
-            "verbose": "true"
+            "verbose": true
         }
     }
 }

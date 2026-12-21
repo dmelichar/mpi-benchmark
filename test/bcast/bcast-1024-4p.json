@@ -1,0 +1,20 @@
+{
+    "benchmark_name": "test-bcast-1024-4p",
+    "test_suite": [
+        {
+            "test_name": "bcast-1024",
+            "test_type": "latency",
+            "collective": "bcast",
+            "messages_data": "bcast-1024.txt",
+            "timeout": 0.01
+        }
+    ],
+    "global_config": {
+        "max_runtime": 3600,
+        "nproc": 4,
+        "output": {
+            "directory": "./results",
+            "verbose": false
+        }
+    }
+}

@@ -9,9 +9,11 @@
                 "data": "equal",
                 "params": {
                     "nproc": 4,
-                    "val": 100
+                    "val": 100,
+                    "m2m": true
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "alltoallw-equal-8p-100",
@@ -21,9 +23,11 @@
                 "data": "equal",
                 "params": {
                     "nproc": 8,
-                    "val": 100
+                    "val": 100,
+                    "m2m": true
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "alltoallw-equal-16p-100",
@@ -33,9 +37,11 @@
                 "data": "equal",
                 "params": {
                     "nproc": 16,
-                    "val": 100
+                    "val": 100,
+                    "m2m": true
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "alltoallw-equal-32p-100",
@@ -45,9 +51,11 @@
                 "data": "equal",
                 "params": {
                     "nproc": 32,
-                    "val": 100
+                    "val": 100,
+                    "m2m": true
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "alltoallw-increasing-4p-100",
@@ -57,9 +65,11 @@
                 "data": "increasing",
                 "params": {
                     "nproc": 4,
-                    "avg": 100
+                    "avg": 100,
+                    "m2m": true
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "alltoallw-increasing-8p-100",
@@ -69,9 +79,11 @@
                 "data": "increasing",
                 "params": {
                     "nproc": 8,
-                    "avg": 100
+                    "avg": 100,
+                    "m2m": true
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "alltoallw-increasing-16p-100",
@@ -81,9 +93,11 @@
                 "data": "increasing",
                 "params": {
                     "nproc": 16,
-                    "avg": 100
+                    "avg": 100,
+                    "m2m": true
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "alltoallw-increasing-32p-100",
@@ -93,9 +107,11 @@
                 "data": "increasing",
                 "params": {
                     "nproc": 32,
-                    "avg": 100
+                    "avg": 100,
+                    "m2m": true
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "alltoallw-two_blocks-4p-100",
@@ -105,9 +121,11 @@
                 "data": "two_blocks",
                 "params": {
                     "nproc": 4,
-                    "avg": 100
+                    "avg": 100,
+                    "m2m": true
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "alltoallw-two_blocks-8p-100",
@@ -117,9 +135,11 @@
                 "data": "two_blocks",
                 "params": {
                     "nproc": 8,
-                    "avg": 100
+                    "avg": 100,
+                    "m2m": true
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "alltoallw-two_blocks-16p-100",
@@ -129,9 +149,11 @@
                 "data": "two_blocks",
                 "params": {
                     "nproc": 16,
-                    "avg": 100
+                    "avg": 100,
+                    "m2m": true
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "alltoallw-two_blocks-32p-100",
@@ -141,9 +163,11 @@
                 "data": "two_blocks",
                 "params": {
                     "nproc": 32,
-                    "avg": 100
+                    "avg": 100,
+                    "m2m": true
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "alltoallw-spikes-4p-100",
@@ -154,9 +178,11 @@
                 "params": {
                     "nproc": 4,
                     "avg": 100,
-                    "rho": 3
+                    "rho": 3,
+                    "m2m": true
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "alltoallw-spikes-8p-100",
@@ -167,9 +193,11 @@
                 "params": {
                     "nproc": 8,
                     "avg": 100,
-                    "rho": 3
+                    "rho": 3,
+                    "m2m": true
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "alltoallw-spikes-16p-100",
@@ -180,9 +208,11 @@
                 "params": {
                     "nproc": 16,
                     "avg": 100,
-                    "rho": 3
+                    "rho": 3,
+                    "m2m": true
                 }
-            }
+            },
+            "timeout": 0.01
         },
         {
             "test_name": "alltoallw-spikes-32p-100",
@@ -193,9 +223,11 @@
                 "params": {
                     "nproc": 32,
                     "avg": 100,
-                    "rho": 3
+                    "rho": 3,
+                    "m2m": true
                 }
-            }
+            },
+            "timeout": 0.01
         }
     ],
     "global_config": {
@@ -203,7 +235,7 @@
         "nproc": 4,
         "output": {
             "directory": "./results",
-            "verbose": "true"
+            "verbose": true
         }
     }
 }

@@ -1,0 +1,115 @@
+MPI Benchmark baseline environment
+Generated (UTC): 2026-12-21T17:41:34Z
+Hostname: ip5p14
+Kernel: Linux 7.3.8-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Sun Dec  6 18:00:04 UTC 2026 x86_64 GNU/Linux
+VERSION_ID=44
+PRETTY_NAME="Fedora Linux 44 (Workstation Edition)"
+CPU: AMD Ryzen 7 5800U with Radeon Graphics
+Logical CPUs: 16
+Compiler: c++ (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)
+CMake: cmake version 4.3.0
+MPI launcher: /usr/lib64/openmpi/bin/mpirun
+MPI version: mpirun (Open MPI) 5.0.9
+MPI version: 
+MPI version: Report bugs to https://www.open-mpi.org/community/help/
+Linked MPI (scatterv):
+  	libmpi.so.40 => /usr/lib64/openmpi/lib/libmpi.so.40 (0x00007f22a6400000)
+  	libopen-pal.so.80 => /usr/lib64/openmpi/lib/libopen-pal.so.80 (0x00007f22a5c03000)
+Build directory: build/release
+Build type: Release
+C++ standard: 20
+Compiler flags (from compile_commands.json):
+  /usr/bin/c++  -I/home/daniel/Development/mpi-benchmark/src -isystem /usr/include/openmpi-x86_64 -O3 -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -Wshadow -o CMakeFiles/scatterv.dir/src/scatterv.cpp.o -c /home/daniel/Development/mpi-benchmark/src/scatterv.cpp
+Python: Python 3.9.24
+Python packages:
+  pydantic==2.9.1
+  numpy==2.0.2
+  matplotlib==3.9.2
+  pandas==2.2.3
+  seaborn==0.13.2
+Pinned requirements (test/requirements.txt):
+  pydantic==2.9.1
+  numpy==2.0.2
+  matplotlib==3.9.2
+  pandas==2.2.3
+  seaborn==0.13.2
+Git commit: 40980ff720a00bface2152bf832b5306b9e664ec
+Git status:  M .gitignore
+Git status:  M CMakeLists.txt
+Git status:  M src/allgatherv.cpp
+Git status:  M src/alltoallw.cpp
+Git status:  M src/bcast.cpp
+Git status:  M src/gatherv.cpp
+Git status:  M src/scatterv.cpp
+Git status:  M test/allgatherv/allgatherv-alldist-4p.json
+Git status:  M test/allgatherv/allgatherv-alternating-4p.json
+Git status:  M test/allgatherv/allgatherv-bucket-4p.json
+Git status:  M test/allgatherv/allgatherv-decreasing-4p.json
+Git status:  M test/allgatherv/allgatherv-equal-4p.json
+Git status:  M test/allgatherv/allgatherv-exponential-4p.json
+Git status:  M test/allgatherv/allgatherv-increasing-4p.json
+Git status:  M test/allgatherv/allgatherv-incrproc.json
+Git status:  M test/allgatherv/allgatherv-normal-4p.json
+Git status:  M test/allgatherv/allgatherv-spikes-4p.json
+Git status:  M test/allgatherv/allgatherv-two-blocks-4p.json
+Git status:  M test/allgatherv/allgatherv-uniform-4p.json
+Git status:  M test/allgatherv/allgatherv-zipfian-4p.json
+Git status:  M test/alltoallw/alltoallw-alldist-4p.json
+Git status:  M test/alltoallw/alltoallw-alternating-4p.json
+Git status:  M test/alltoallw/alltoallw-bucket-4p.json
+Git status:  M test/alltoallw/alltoallw-decreasing-4p.json
+Git status:  M test/alltoallw/alltoallw-equal-4p.json
+Git status:  M test/alltoallw/alltoallw-exponential-4p.json
+Git status:  M test/alltoallw/alltoallw-increasing-4p.json
+Git status:  M test/alltoallw/alltoallw-incrproc.json
+Git status:  M test/alltoallw/alltoallw-normal-4p.json
+Git status:  M test/alltoallw/alltoallw-spikes-4p.json
+Git status:  M test/alltoallw/alltoallw-two-blocks-4p.json
+Git status:  M test/alltoallw/alltoallw-uniform-4p.json
+Git status:  M test/alltoallw/alltoallw-zipfian-4p.json
+Git status:  M test/data.py
+Git status:  M test/gatherv/gatherv-alldist-4p.json
+Git status:  M test/gatherv/gatherv-alternating-4p.json
+Git status:  M test/gatherv/gatherv-bucket-4p.json
+Git status:  M test/gatherv/gatherv-decreasing-4p.json
+Git status:  M test/gatherv/gatherv-equal-4p.json
+Git status:  M test/gatherv/gatherv-exponential-4p.json
+Git status:  M test/gatherv/gatherv-increasing-4p.json
+Git status:  M test/gatherv/gatherv-incrproc.json
+Git status:  M test/gatherv/gatherv-normal-4p.json
+Git status:  M test/gatherv/gatherv-spikes-4p.json
+Git status:  M test/gatherv/gatherv-two-blocks-4p.json
+Git status:  M test/gatherv/gatherv-uniform-4p.json
+Git status:  M test/gatherv/gatherv-zipfian-4p.json
+Git status:  M test/plot.py
+Git status:  M test/requirements.txt
+Git status:  M test/scatterv/scatterv-alldist-4p.json
+Git status:  M test/scatterv/scatterv-alternating-4p.json
+Git status:  M test/scatterv/scatterv-bucket-4p.json
+Git status:  M test/scatterv/scatterv-decreasing-4p.json
+Git status:  M test/scatterv/scatterv-equal-4p.json
+Git status:  M test/scatterv/scatterv-exponential-4p.json
+Git status:  M test/scatterv/scatterv-increasing-4p.json
+Git status:  M test/scatterv/scatterv-incrproc.json
+Git status:  M test/scatterv/scatterv-normal-4p.json
+Git status:  M test/scatterv/scatterv-spikes-4p.json
+Git status:  M test/scatterv/scatterv-two-blocks-4p.json
+Git status:  M test/scatterv/scatterv-uniform-4p.json
+Git status:  M test/scatterv/scatterv-zipfian-4p.json
+Git status:  M test/suite.py
+Git status: ?? CMakePresets.json
+Git status: ?? baseline/
+Git status: ?? docs/
+Git status: ?? hydra/
+Git status: ?? scripts/
+Git status: ?? src/core/
+Git status: ?? src/customMatrix.csv
+Git status: ?? src/probe.cpp
+Git status: ?? test/bcast/
+Git status: ?? test/iteration_mismatch.cpp
+Git status: ?? test/overhead.py
+Git status: ?? test/smoke.py
+Git status: ?? test/unit_tests.cpp
+perf: unavailable on PATH (profiling gap documented in baseline/README.md)
+Measurement settings: nproc=4 timeout=1s
+Workload: equal distribution 262144 double elements/rank; bcast 1048576 double elements

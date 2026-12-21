@@ -1,1 +1,12 @@
 doc/*.pdf
+build/
+cmake-build-*/
+build-*/
+results/
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+test/venv/
+.pytest_cache/
+*.egg-info/

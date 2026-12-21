@@ -1,0 +1,4 @@
+Harness probe: iterations=100000 avg=0.025699 us total=0.002570 s
+Reference bcast: elements=1048576 ranks=4 iterations=299 avg=3080.530000 us min=1214.370000 us max=4222.750000 us
+Estimated harness overhead over reference iterations: 0.000008 s (0.0008% of reference latency)
+Overhead ratio threshold: 2.00%

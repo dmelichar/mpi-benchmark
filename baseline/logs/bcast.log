@@ -1,0 +1,10 @@
+                         Avg Latency (μs)        Min Latency (μs)        Max Latency (μs)        
+Rank 0                   3083.33                  1311.26                  4667.71                  
+Rank 1                   3089.02                  2573.15                  4481                     
+Rank 2                   3094.36                  2724.58                  4982.2                   
+Rank 3                   3094.49                  2725.28                  4982.78                  
+
+Global messages count    Avg Latency (μs)        Min Latency (μs)        Max Latency (μs)        Iterations               
+1048576                  3090.3                   1311.26                  4982.78                  274                      
+
+Latencies saved to baseline/csv/bcast.csv
